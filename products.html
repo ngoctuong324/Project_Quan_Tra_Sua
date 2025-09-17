@@ -1,0 +1,251 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý sản phẩm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+      <script>
+        function toggleModal() {
+                 document.getElementById('productModal').classList.toggle('hidden');
+             }
+       </script>
+</head>
+<body class="bg-[#f8f5f0]">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <div class="w-1/5 bg-[#fdf7ec] p-6">
+            <div class="flex items-center mb-8">
+                <i class="fas fa-mug-hot text-2xl text-[#d4a373]"></i>
+                <span class="ml-2 text-xl font-bold text-[#d4a373]">Trà Sữa Hub</span>
+            </div>
+            <nav class="space-y-4">
+                <div class="text-[#d4a373] font-semibold">QUẢN LÝ</div>
+                <a href="Dashboard.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-tachometer-alt mr-2"></i> Dashboard
+                </a>
+                <a href="employees.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-users mr-2"></i> Nhân viên
+                </a>
+                <a href="products.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-box mr-2"></i> Sản phẩm
+                </a>
+                <a href="warehouse.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373] bg-[#fdf7ec]">
+                    <i class="fas fa-warehouse mr-2"></i> Kho hàng
+                </a>
+                <div class="text-[#d4a373] font-semibold">HOẠT ĐỘNG</div>
+                <a href="Đơn hàng.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-shopping-cart mr-2"></i> Đơn hàng
+                </a>
+                <a href="Báo cáo.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-chart-line mr-2"></i> Báo cáo
+                </a>
+                <div class="text-[#d4a373] font-semibold">CÀI ĐẶT</div>
+                <a href="#" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-cog mr-2"></i> Cài đặt
+                </a>
+                <a href="Đăng xuất.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-sign-out-alt mr-2"></i> Đăng xuất
+                </a>
+            </nav>
+        </div>
+   <!-- Main Content -->
+   <div class="flex-1 p-6">
+    <div class="flex justify-between items-center mb-6">
+     <div class="relative w-1/2">
+      <input class="w-full p-2 border border-gray-300 rounded-md" placeholder="Tìm kiếm..." type="text"/>
+      <i class="fas fa-search absolute top-3 right-3 text-gray-400">
+      </i>
+     </div>
+     <div class="flex items-center space-x-4">
+      <div class="flex items-center space-x-2">
+       <i class="fas fa-bell text-gray-400">
+       </i>
+       <div class="flex items-center space-x-2">
+        <div class="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center text-white">
+         AM
+        </div>
+        <span>
+         Admin
+        </span>
+       </div>
+      </div>
+      <button class="bg-[#c8a27c] text-white px-4 py-2 rounded-md flex items-center space-x-2" onclick="toggleModal()">
+       <i class="fas fa-plus">
+       </i>
+       <span>
+        Thêm sản phẩm
+       </span>
+      </button>
+     </div>
+    </div>
+    <h2 class="text-2xl font-semibold mb-4">
+     Quản lý sản phẩm
+    </h2>
+    <div class="bg-white p-6 rounded-md shadow-md">
+     <div class="flex items-center space-x-4 mb-6">
+      <button class="bg-[#f8f8f4] text-gray-700 px-4 py-2 rounded-md">
+       Đồ uống
+      </button>
+      <button class="bg-[#f8f8f4] text-gray-700 px-4 py-2 rounded-md">
+       Topping
+      </button>
+     </div>
+     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <!-- Product Card -->
+      <div class="bg-[#f8f8f4] p-4 rounded-md shadow-md">
+       <img alt="Trà Sữa Trân Châu Đen" class="w-full h-32 object-cover rounded-md mb-4" height="100" src="https://storage.googleapis.com/a1aa/image/IKYGdWArCeqvBBwyqZ7Ag1Gc3OeVOlv4OBiI1kiKJ5I.jpg" width="100"/>
+       <h3 class="text-lg font-semibold">
+        Trà Sữa Trân Châu Đen
+       </h3>
+       <p class="text-gray-500">
+        TS001
+       </p>
+       <p class="text-gray-700">
+        Trà sữa truyền thống với trân châu đen
+       </p>
+       <div class="flex justify-between items-center mt-4">
+        <span class="text-[#c8a27c] font-semibold">
+         35.000 ₫
+        </span>
+        <span class="bg-green-100 text-green-600 px-2 py-1 rounded-md">
+         Đang bán
+        </span>
+       </div>
+      </div>
+      <!-- Product Card -->
+      <div class="bg-[#f8f8f4] p-4 rounded-md shadow-md">
+       <img alt="Trà Đào Cam Sả" class="w-full h-32 object-cover rounded-md mb-4" height="100" src="https://storage.googleapis.com/a1aa/image/3DuGe4ot0WGQS7Ahh8e_lGF1jE1Ek9FhgRTNu_qoDeM.jpg" width="100"/>
+       <h3 class="text-lg font-semibold">
+        Trà Đào Cam Sả
+       </h3>
+       <p class="text-gray-500">
+        TS002
+       </p>
+       <p class="text-gray-700">
+        Hồng trà kết hợp với đào, cam và sả
+       </p>
+       <div class="flex justify-between items-center mt-4">
+        <span class="text-[#c8a27c] font-semibold">
+         30.000 ₫
+        </span>
+        <span class="bg-green-100 text-green-600 px-2 py-1 rounded-md">
+         Đang bán
+        </span>
+       </div>
+      </div>
+      <!-- Product Card -->
+      <div class="bg-[#f8f8f4] p-4 rounded-md shadow-md">
+       <img alt="Matcha Đá Xay" class="w-full h-32 object-cover rounded-md mb-4" height="100" src="https://storage.googleapis.com/a1aa/image/X9Uv6AMoGtC8InAZeSi2q4kd9sEEaRDZYL_3t_7xT8g.jpg" width="100"/>
+       <h3 class="text-lg font-semibold">
+        Matcha Đá Xay
+       </h3>
+       <p class="text-gray-500">
+        TS003
+       </p>
+       <p class="text-gray-700">
+        Matcha Nhật Bản xay với đá và sữa
+       </p>
+       <div class="flex justify-between items-center mt-4">
+        <span class="text-[#c8a27c] font-semibold">
+         45.000 ₫
+        </span>
+        <span class="bg-green-100 text-green-600 px-2 py-1 rounded-md">
+         Đang bán
+        </span>
+       </div>
+      </div>
+      <!-- Product Card -->
+      <div class="bg-[#f8f8f4] p-4 rounded-md shadow-md">
+       <img alt="Hồng Trà Sữa" class="w-full h-32 object-cover rounded-md mb-4" height="100" src="https://storage.googleapis.com/a1aa/image/wUjp_kH86TdaXWCdD40LGq0OGyyRcBU3hLWbXETqQwA.jpg" width="100"/>
+       <h3 class="text-lg font-semibold">
+        Hồng Trà Sữa
+       </h3>
+       <p class="text-gray-500">
+        TS004
+       </p>
+       <p class="text-gray-700">
+        Hồng trà kết hợp với sữa tươi
+       </p>
+       <div class="flex justify-between items-center mt-4">
+        <span class="text-[#c8a27c] font-semibold">
+         30.000 ₫
+        </span>
+        <span class="bg-green-100 text-green-600 px-2 py-1 rounded-md">
+         Đang bán
+        </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Modal -->
+  <div class="fixed inset-0 bg-gray-600 bg-opacity-50 flex items-center justify-center hidden" id="productModal">
+   <div class="bg-white p-6 rounded-md shadow-md w-1/3">
+    <div class="flex justify-between items-center mb-4">
+     <h2 class="text-xl font-bold">
+      Thêm sản phẩm mới
+     </h2>
+     <button class="text-gray-500" onclick="toggleModal()">
+      ×
+     </button>
+    </div>
+    <form>
+     <div class="mb-4">
+      <label class="block text-gray-700">
+       Tên sản phẩm
+      </label>
+      <input class="w-full border border-gray-300 rounded px-4 py-2" type="text"/>
+     </div>
+     <div class="mb-4">
+      <label class="block text-gray-700">
+       Loại
+      </label>
+      <select class="w-full border border-gray-300 rounded px-4 py-2">
+       <option>
+        Đồ uống
+       </option>
+      </select>
+     </div>
+     <div class="mb-4">
+      <label class="block text-gray-700">
+       Giá (VND)
+      </label>
+      <input class="w-full border border-gray-300 rounded px-4 py-2" type="number" value="0"/>
+     </div>
+     <div class="mb-4">
+      <label class="block text-gray-700">
+       Mô tả
+      </label>
+      <textarea class="w-full border border-gray-300 rounded px-4 py-2"></textarea>
+     </div>
+     <div class="mb-4">
+      <label class="block text-gray-700">
+       Trạng thái
+      </label>
+      <select class="w-full border border-gray-300 rounded px-4 py-2">
+       <option>
+        Đang bán
+       </option>
+      </select>
+     </div>
+     <div class="flex justify-end">
+      <button class="bg-gray-300 text-gray-700 px-4 py-2 rounded mr-2" onclick="toggleModal()" type="button">
+       Hủy
+      </button>
+      <button class="bg-[#c8a27c] text-white px-4 py-2 rounded" type="submit">
+       Thêm
+      </button>
+     </div>
+    </form>
+   </div>
+  </div>
+ </body>
+</html>

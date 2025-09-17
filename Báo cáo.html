@@ -1,0 +1,141 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#f8f5f0]">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <div class="w-1/5 bg-[#fdf7ec] p-6">
+            <div class="flex items-center mb-8">
+                <i class="fas fa-mug-hot text-2xl text-[#d4a373]"></i>
+                <span class="ml-2 text-xl font-bold text-[#d4a373]">Trà Sữa Hub</span>
+            </div>
+            <nav class="space-y-4">
+                <div class="text-[#d4a373] font-semibold">QUẢN LÝ</div>
+                <a href="Dashboard.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-tachometer-alt mr-2"></i> Dashboard
+                </a>
+                <a href="employees.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-users mr-2"></i> Nhân viên
+                </a>
+                <a href="products.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-box mr-2"></i> Sản phẩm
+                </a>
+                <a href="warehouse.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373] bg-[#fdf7ec]">
+                    <i class="fas fa-warehouse mr-2"></i> Kho hàng
+                </a>
+                <div class="text-[#d4a373] font-semibold">HOẠT ĐỘNG</div>
+                <a href="Đơn hàng.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-shopping-cart mr-2"></i> Đơn hàng
+                </a>
+                <a href="Báo cáo.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-chart-line mr-2"></i> Báo cáo
+                </a>
+                <div class="text-[#d4a373] font-semibold">CÀI ĐẶT</div>
+                <a href="#" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-cog mr-2"></i> Cài đặt
+                </a>
+                <a href="Đăng xuất.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-sign-out-alt mr-2"></i> Đăng xuất
+                </a>
+            </nav>
+        </div>
+   <!-- Main Content -->
+   <div class="flex-1 p-6">
+    <div class="flex justify-between items-center mb-6">
+     <div class="relative w-1/2">
+      <input class="w-full p-2 pl-10 border border-[#e0e0e0] rounded" placeholder="Tìm kiếm..." type="text"/>
+      <i class="fas fa-search absolute left-3 top-3 text-[#b0a8a0]">
+      </i>
+     </div>
+     <div class="flex items-center">
+      <i class="fas fa-bell text-[#b0a8a0] mr-6">
+      </i>
+      <div class="flex items-center">
+       <img alt="Admin Avatar" class="w-10 h-10 rounded-full mr-2" src="https://placehold.co/40x40"/>
+       <span class="font-medium">
+        Admin
+       </span>
+      </div>
+     </div>
+    </div>
+    <h1 class="text-2xl font-bold mb-6">
+     Báo cáo
+    </h1>
+    <div class="bg-white p-6 rounded shadow">
+     <h2 class="text-xl font-semibold mb-4">
+      Doanh thu theo ngày
+     </h2>
+     <div class="grid grid-cols-3 gap-4">
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 01
+       </span>
+       <span class="block text-[#b0a8a0]">
+        1,000,000 đ
+       </span>
+      </div>
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 02
+       </span>
+       <span class="block text-[#b0a8a0]">
+        1,200,000 đ
+       </span>
+      </div>
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 03
+       </span>
+       <span class="block text-[#b0a8a0]">
+        900,000 đ
+       </span>
+      </div>
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 04
+       </span>
+       <span class="block text-[#b0a8a0]">
+        1,500,000 đ
+       </span>
+      </div>
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 05
+       </span>
+       <span class="block text-[#b0a8a0]">
+        1,100,000 đ
+       </span>
+      </div>
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 06
+       </span>
+       <span class="block text-[#b0a8a0]">
+        1,300,000 đ
+       </span>
+      </div>
+      <div class="p-4 border border-[#e0e0e0] rounded text-center">
+       <span class="block font-medium">
+        Ngày 07
+       </span>
+       <span class="block text-[#b0a8a0]">
+        1,400,000 đ
+       </span>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </body>
+</html>

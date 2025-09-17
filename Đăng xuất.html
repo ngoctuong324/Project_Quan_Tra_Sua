@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Đăng Xuất - Trà Sữa Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <script>
+        function redirectToLogin() {
+            // Chuyển hướng đến trang đăng nhập
+            window.location.href = "Đăng nhập.html";
+        }
+    </script>
+</head>
+<body class="bg-beige-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white shadow-lg rounded-lg flex flex-col items-center p-10 w-full max-w-md">
+        <div class="flex items-center mb-6">
+            <i class="fas fa-sign-out-alt text-2xl text-[#d4a373]"></i>
+            <span class="ml-2 text-xl font-bold text-[#d4a373]">Đăng Xuất</span>
+        </div>
+        <p class="text-center text-brown-500 mb-8">
+            Bạn đã đăng xuất thành công. Cảm ơn bạn đã sử dụng dịch vụ của chúng tôi!
+        </p>
+        <button onclick="redirectToLogin()" class="bg-blue-500 text-white py-2 px-4 rounded-lg hover:bg-blue-600">Quay lại Đăng nhập</button>
+    </div>
+</body>
+</html>

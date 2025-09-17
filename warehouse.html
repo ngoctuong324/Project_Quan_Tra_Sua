@@ -1,0 +1,236 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý kho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#f8f5f0]">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <div class="w-1/5 bg-[#fdf7ec] p-6">
+            <div class="flex items-center mb-8">
+                <i class="fas fa-mug-hot text-2xl text-[#d4a373]"></i>
+                <span class="ml-2 text-xl font-bold text-[#d4a373]">Trà Sữa Hub</span>
+            </div>
+            <nav class="space-y-4">
+                <div class="text-[#d4a373] font-semibold">QUẢN LÝ</div>
+                <a href="Dashboard.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-tachometer-alt mr-2"></i> Dashboard
+                </a>
+                <a href="employees.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-users mr-2"></i> Nhân viên
+                </a>
+                <a href="products.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-box mr-2"></i> Sản phẩm
+                </a>
+                <a href="warehouse.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373] bg-[#fdf7ec]">
+                    <i class="fas fa-warehouse mr-2"></i> Kho hàng
+                </a>
+                <div class="text-[#d4a373] font-semibold">HOẠT ĐỘNG</div>
+                <a href="Đơn hàng.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-shopping-cart mr-2"></i> Đơn hàng
+                </a>
+                <a href="Báo cáo.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-chart-line mr-2"></i> Báo cáo
+                </a>
+                <div class="text-[#d4a373] font-semibold">CÀI ĐẶT</div>
+                <a href="#" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-cog mr-2"></i> Cài đặt
+                </a>
+                <a href="Đăng xuất.html" class="flex items-center text-[#6b4f4f] hover:text-[#d4a373]">
+                    <i class="fas fa-sign-out-alt mr-2"></i> Đăng xuất
+                </a>
+            </nav>
+        </div>
+        <!-- Main Content -->
+        <div class="flex-1 p-6">
+            <div class="flex justify-between items-center mb-6">
+                <div class="relative w-1/2">
+                    <input type="text" class="w-full p-2 pl-10 border border-gray-300 rounded-lg" placeholder="Tìm kiếm...">
+                    <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <i class="fas fa-bell text-gray-400"></i>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-[#d4a373] rounded-full flex items-center justify-center text-white">AM</div>
+                        <span class="text-gray-600">Admin</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-2xl font-bold text-gray-700">Quản lý kho</h1>
+                <button class="bg-[#d4a373] text-white px-4 py-2 rounded-lg">+ Thêm nguyên liệu</button>
+            </div>
+            <div class="flex space-x-6 mb-6">
+                <!-- Nguyên liệu sắp hết -->
+                <div class="w-1/2 bg-[#fff7f7] p-4 rounded-lg">
+                    <h2 class="text-lg font-semibold text-red-600 flex items-center">
+                        <i class="fas fa-exclamation-triangle mr-2"></i> Nguyên liệu sắp hết
+                    </h2>
+                    <div class="mt-4 space-y-4">
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Trân châu đen</h3>
+                                <p class="text-gray-500">Còn 120g (Ngưỡng: 300g)</p>
+                            </div>
+                            <button class="bg-red-100 text-red-600 px-4 py-2 rounded-lg">Nhập hàng</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Bột matcha</h3>
+                                <p class="text-gray-500">Còn 350g (Ngưỡng: 500g)</p>
+                            </div>
+                            <button class="bg-red-100 text-red-600 px-4 py-2 rounded-lg">Nhập hàng</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Đường nâu</h3>
+                                <p class="text-gray-500">Còn 850g (Ngưỡng: 1000g)</p>
+                            </div>
+                            <button class="bg-red-100 text-red-600 px-4 py-2 rounded-lg">Nhập hàng</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Nguyên liệu sắp hết hạn -->
+                <div class="w-1/2 bg-[#fffbea] p-4 rounded-lg">
+                    <h2 class="text-lg font-semibold text-yellow-600 flex items-center">
+                        <i class="fas fa-exclamation-circle mr-2"></i> Nguyên liệu sắp hết hạn
+                    </h2>
+                    <div class="mt-4 space-y-4">
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Bột trà sữa</h3>
+                                <p class="text-gray-500">HSD: 15/06/2024 (còn -278 ngày)</p>
+                            </div>
+                            <button class="bg-yellow-100 text-yellow-600 px-4 py-2 rounded-lg">Sử dụng sớm</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Trân châu đen</h3>
+                                <p class="text-gray-500">HSD: 17/07/2023 (còn -612 ngày)</p>
+                            </div>
+                            <button class="bg-yellow-100 text-yellow-600 px-4 py-2 rounded-lg">Sử dụng sớm</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Bột matcha</h3>
+                                <p class="text-gray-500">HSD: 01/12/2023 (còn -475 ngày)</p>
+                            </div>
+                            <button class="bg-yellow-100 text-yellow-600 px-4 py-2 rounded-lg">Sử dụng sớm</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Sữa tươi không đường</h3>
+                                <p class="text-gray-500">HSD: 25/06/2023 (còn -634 ngày)</p>
+                            </div>
+                            <button class="bg-yellow-100 text-yellow-600 px-4 py-2 rounded-lg">Sử dụng sớm</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Đường nâu</h3>
+                                <p class="text-gray-500">HSD: 10/12/2023 (còn -466 ngày)</p>
+                            </div>
+                            <button class="bg-yellow-100 text-yellow-600 px-4 py-2 rounded-lg">Sử dụng sớm</button>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-4 rounded-lg shadow">
+                            <div>
+                                <h3 class="text-gray-700 font-semibold">Thạch trái cây</h3>
+                                <p class="text-gray-500">HSD: 05/09/2023 (còn -562 ngày)</p>
+                            </div>
+                            <button class="bg-yellow-100 text-yellow-600 px-4 py-2 rounded-lg">Sử dụng sớm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Danh sách nguyên liệu -->
+            <div class="bg-white p-6 rounded shadow">
+                <h2 class="text-xl font-semibold mb-4">Danh sách nguyên liệu</h2>
+                <table class="w-full text-left">
+                    <thead>
+                        <tr>
+                            <th class="pb-2">Mã NL</th>
+                            <th class="pb-2">Tên nguyên liệu</th>
+                            <th class="pb-2">Số lượng</th>
+                            <th class="pb-2">Trạng thái</th>
+                            <th class="pb-2">Nhà cung cấp</th>
+                            <th class="pb-2">Nhập hàng gần nhất</th>
+                            <th class="pb-2">Hạn sử dụng</th>
+                            <th class="pb-2"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t">
+                            <td class="py-2">NL001</td>
+                            <td class="py-2">Bột trà sữa</td>
+                            <td class="py-2">2500g</td>
+                            <td class="py-2"><span class="text-green-500">Đủ dùng</span></td>
+                            <td class="py-2">Nhà phân phối Minh Anh</td>
+                            <td class="py-2">15/06/2023</td>
+                            <td class="py-2">15/06/2024</td>
+                            <td class="py-2 text-right"><i class="fas fa-ellipsis-h"></i></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-2">NL002</td>
+                            <td class="py-2">Trân châu đen</td>
+                            <td class="py-2">120g</td>
+                            <td class="py-2"><span class="text-orange-500">Sắp hết</span></td>
+                            <td class="py-2">Nhà phân phối Gia Phát</td>
+                            <td class="py-2">17/06/2023</td>
+                            <td class="py-2">17/07/2023</td>
+                            <td class="py-2 text-right"><i class="fas fa-ellipsis-h"></i></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-2">NL003</td>
+                            <td class="py-2">Bột matcha</td>
+                            <td class="py-2">350g</td>
+                            <td class="py-2"><span class="text-orange-500">Sắp hết</span></td>
+                            <td class="py-2">Matcha Premium</td>
+                            <td class="py-2">01/06/2023</td>
+                            <td class="py-2">01/12/2023</td>
+                            <td class="py-2 text-right"><i class="fas fa-ellipsis-h"></i></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-2">NL004</td>
+                            <td class="py-2">Sữa tươi không đường</td>
+                            <td class="py-2">4000ml</td>
+                            <td class="py-2"><span class="text-green-500">Đủ dùng</span></td>
+                            <td class="py-2">Vinamilk</td>
+                            <td class="py-2">12/06/2023</td>
+                            <td class="py-2">25/06/2023</td>
+                            <td class="py-2 text-right"><i class="fas fa-ellipsis-h"></i></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-2">NL005</td>
+                            <td class="py-2">Đường nâu</td>
+                            <td class="py-2">850g</td>
+                            <td class="py-2"><span class="text-green-500">Đủ dùng</span></td>
+                            <td class="py-2">Nhà phân phối Minh Anh</td>
+                            <td class="py-2">10/06/2023</td>
+                            <td class="py-2">10/12/2023</td>
+                            <td class="py-2 text-right"><i class="fas fa-ellipsis-h"></i></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="py-2">NL006</td>
+                            <td class="py-2">Thạch trái cây</td>
+                            <td class="py-2">1200g</td>
+                            <td class="py-2"><span class="text-green-500">Đủ dùng</span></td>
+                            <td class="py-2">Nhà phân phối Gia Phát</td>
+                            <td class="py-2">05/06/2023</td>
+                            <td class="py-2">05/09/2023</td>
+                            <td class="py-2 text-right"><i class="fas fa-ellipsis-h"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
